@@ -1,16 +1,23 @@
-## Hi there 👋
+# Good evening, I'm DaringWaffle62
 
-<!--
-**DaringWaffle62/DaringWaffle62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code. Coffee. Repeat. Data engineer.
 
-Here are some ideas to get you started:
+I'm a data engineer. Weekend hacker. Writing from Tel Aviv.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Conversational Russian
+
+## Quick intro
+
+- 💬 Ask me about CSS
+- ⚡ Into vinyl records
+- 🌱 Learning Vietnamese and Thai
+- 🔭 Currently building a side project that keeps growing
+
+## Right now
+
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring clean code
+
+_Thanks for reading — feel free to look around._
